@@ -1,0 +1,23 @@
+# Secrets : ne JAMAIS commiter
+*.keystore
+*.jks
+*.p12
+keystore*
+*.b64
+
+# Fichiers générés par la compilation
+*.apk
+*.aab
+app/
+gradle/
+gradlew
+gradlew.bat
+build.gradle
+settings.gradle
+gradle.properties
+manifest-checksum.txt
+store_icon.png
+build/
+.gradle/
+local.properties
+node_modules/
